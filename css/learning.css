@@ -1,0 +1,7 @@
+.learning-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.learning-grid .card h3 { color: #38bdf8; }
+.learning-grid .card p { color: #f1f5f9; }
+.learning-grid .card:hover, .learning-grid .card:focus-visible { border-color: #38bdf8; }
+.learning-grid .card:focus-visible { outline: 2px solid #38bdf8; outline-offset: 3px; }
+@media (max-width: 850px) { .learning-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .learning-grid { grid-template-columns: 1fr; } }
