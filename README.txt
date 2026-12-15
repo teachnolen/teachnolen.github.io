@@ -1,0 +1,2 @@
+TeachNolen static website
+Upload the contents of this ZIP to your static hosting root. For GitHub Pages, extract first and upload the files and folders, then enable Pages and HTTPS. No server-side code is included. Hosting provider not confirmed. Use MFA. Do not publish private information. The site does not set cookies or collect data; your host may log requests. CSP is a meta policy; host-level headers such as frame-ancestors require host configuration. Technical content is introductory and not independently source-verified. No browser rendering test performed.

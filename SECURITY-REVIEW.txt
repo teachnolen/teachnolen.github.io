@@ -1,0 +1,1 @@
+Static inspection: all HTML parsed; no script, iframe, object, embed, form or event-handler attributes; all href/src references resolve to local files; CSS has no url() references. Images re-encoded as RGB PNG. No malware scanner or live browser test performed. This is not a guarantee against hosting or browser vulnerabilities.
