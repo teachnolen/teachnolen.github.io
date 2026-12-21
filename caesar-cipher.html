@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Caesar Cipher in Python | TeachNolen</title>
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/learning.css">
-</head>
+
+
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/learning.css"><link rel="stylesheet" href="css/network-ports.css"></head>
 <body>
-<header><a href="index.html"><img src="images/logo.png" alt="TeachNolen logo" width="76" height="76"></a><div><strong>TEACHNOLEN</strong><p>Cybersecurity • Computer Science • Programming</p></div></header>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="learn-networking.html">Networking</a><a href="learn-cybersecurity.html">Cybersecurity</a><a href="learn-forensics.html">Digital Forensics</a><a href="learn-programming.html">Programming</a><a href="learn-operating-systems.html">Operating Systems</a><a href="learn-cyber-lab.html">Cyber Lab</a><a href="resources.html">Resources</a><a href="about.html">About TeachNolen</a></nav>
+<header><a href="index.html"><img alt="TeachNolen logo" height="76" src="images/logo.png" width="76"/></a><div><strong>TEACHNOLEN</strong><p>Cybersecurity • Computer Science • Programming</p></div></header>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="learn-networking.html">Networking</a><a href="learn-cybersecurity.html">Cybersecurity</a><a href="learn-forensics.html">Digital Forensics</a><a href="learn-programming.html" aria-current="location">Programming</a><a href="learn-operating-systems.html">Operating Systems</a><a href="learn-cyber-lab.html">Cyber Lab</a><a href="resources.html">Resources</a><a href="about.html">About TeachNolen</a></nav>
 <main>
 <p><a href="index.html">Home</a> / <a href="learn-programming.html">Programming</a> / <a href="python.html">Python</a> / Caesar Cipher</p>
 <h1>Caesar Cipher in Python</h1>
@@ -20,7 +20,7 @@
 <ul><li><strong>Plaintext:</strong> The original message.</li><li><strong>Ciphertext:</strong> The encrypted message.</li><li><strong>Encryption key:</strong> In this cipher, the number of positions to shift each letter.</li><li><strong>Mathematical calculations:</strong> The operations used to transform each letter.</li></ul>
 <h2>The Encryption Formula</h2><pre><code>C = (P + K) mod 26</code></pre>
 <p>P is the plaintext letter index, K is the encryption key, and C is the ciphertext letter index. The modulo operation wraps the result around the 26-letter alphabet, using indexes 0 through 25.</p>
-<h2>Source Code</h2><p><a href="cipher.py" download>Download Python source code</a></p><p>I've included comments throughout the program to help you understand the logic behind the code. Copy the code below into a Python file named <code>cipher.py</code>.</p>
+<h2>Source Code</h2><p>I've included comments throughout the program to help you understand the logic behind the code. Copy the code below into a Python file named <code>cipher.py</code>.</p>
 <pre><code># Caesar Cipher Encryption Program
 
 # First, we need a string to store all 26 letters
