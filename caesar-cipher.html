@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Caesar Cipher in Python | TeachNolen</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/learning.css">
+</head>
+<body>
+<header><a href="index.html"><img src="images/logo.png" alt="TeachNolen logo" width="76" height="76"></a><div><strong>TEACHNOLEN</strong><p>Cybersecurity • Computer Science • Programming</p></div></header>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="learn-networking.html">Networking</a><a href="learn-cybersecurity.html">Cybersecurity</a><a href="learn-forensics.html">Digital Forensics</a><a href="learn-programming.html">Programming</a><a href="learn-operating-systems.html">Operating Systems</a><a href="learn-cyber-lab.html">Cyber Lab</a><a href="resources.html">Resources</a><a href="about.html">About TeachNolen</a></nav>
+<main>
+<p><a href="index.html">Home</a> / <a href="learn-programming.html">Programming</a> / <a href="python.html">Python</a> / Caesar Cipher</p>
+<h1>Caesar Cipher in Python</h1>
+<p>A great way to learn the fundamentals of encryption is to build a Caesar cipher program in Python. Although the Caesar cipher is not secure enough to protect sensitive data, it helps us understand the logic behind encryption.</p>
+<h2>BIG Question</h2><p>How can we use Python to convert plaintext into ciphertext?</p>
+<h2>Fundamentals of Encryption</h2>
+<ul><li><strong>Plaintext:</strong> The original message.</li><li><strong>Ciphertext:</strong> The encrypted message.</li><li><strong>Encryption key:</strong> In this cipher, the number of positions to shift each letter.</li><li><strong>Mathematical calculations:</strong> The operations used to transform each letter.</li></ul>
+<h2>The Encryption Formula</h2><pre><code>C = (P + K) mod 26</code></pre>
+<p>P is the plaintext letter index, K is the encryption key, and C is the ciphertext letter index. The modulo operation wraps the result around the 26-letter alphabet, using indexes 0 through 25.</p>
+<h2>Source Code</h2><p><a href="cipher.py" download>Download Python source code</a></p><p>I've included comments throughout the program to help you understand the logic behind the code. Copy the code below into a Python file named <code>cipher.py</code>.</p>
+<pre><code># Caesar Cipher Encryption Program
+
+# First, we need a string to store all 26 letters
+alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+
+# Ask the user for a message and convert it to uppercase
+plaintext = input("Enter a word: ").upper()
+
+# Ask the user how many positions to shift each letter
+key = int(input("Enter your key: "))
+
+# Create an empty string to store our encrypted message
+ciphertext = ""
+
+# We need a for loop to go through each letter
+for letter in plaintext:
+
+    # Check to see if the letter is in our alphabet
+    if letter in alphabet:
+
+        # Find the index of the plaintext letter
+        p = alphabet.index(letter)
+
+        # Use the Caesar cipher encryption formula
+        # C = (P + K) mod 26
+        # P = Plaintext letter index
+        # K = Encryption key
+        # C = Ciphertext letter index
+        # Modulo allows us to wrap around the alphabet
+        c = (p + key) % 26
+
+        # Use the new index to find the encrypted letter
+        # and add it to our ciphertext
+        ciphertext += alphabet[c]
+
+    # Keep spaces, numbers, and punctuation unchanged
+    else:
+        ciphertext += letter
+
+# Display the encrypted message
+print("Ciphertext:", ciphertext)</code></pre>
+<h2>Run the Program</h2><p>Open a terminal in the folder containing your Python file and run:</p><pre><code>python3 cipher.py</code></pre><p>On Windows, you may need to use <code>python cipher.py</code> or <code>py cipher.py</code> instead. Enter a whole number for the key.</p>
+<h3>Example Output</h3><pre><code>Enter a word: TeachNolen
+Enter your key: 5
+Ciphertext: YJFHMSTQJS</code></pre>
+<h2>Coding Challenge</h2><p>Our program currently encrypts letters, but what if we wanted to encrypt numbers as well? Can you figure out what changes need to be made to the program?</p>
+<p>Test your modified program with a message containing both letters and numbers.</p>
+<!-- Add a link to the published YouTube lesson here when available. -->
+<p><a href="python.html">Return to Python</a></p>
+</main><footer>Still Learning. Still Training. Still Defending.<p>Educational demonstrations only. Practice in authorized environments.</p></footer>
+</body></html>
